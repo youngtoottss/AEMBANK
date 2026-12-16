@@ -90,13 +90,16 @@
                 <div class="nl-week-selector" id="weekSelector">
                     <button class="nl-week-btn" onclick="toggleWeekDropdown(event)">
                         <i class="far fa-calendar-alt"></i>
-                        <span id="selectedWeek">30 Nov – 4 December 2026</span>
+                        <span id="selectedWeek">7 – 11 December 2026</span>
                         <i class="fas fa-chevron-down nl-chevron"></i>
                     </button>
                     <div class="nl-week-dropdown" id="weekDropdown">
                         <div class="nl-week-dropdown-label">Select Week</div>
                         <div class="nl-week-options-list">
-                        <button class="nl-week-option active" onclick="selectWeek(this, '30 Nov – 4 December 2026', 'week-nov30')">
+                        <button class="nl-week-option active" onclick="selectWeek(this, '7 – 11 December 2026', 'week-dec7')">
+                            7 – 11 December 2026
+                        </button>
+                        <button class="nl-week-option" onclick="selectWeek(this, '30 Nov – 4 December 2026', 'week-nov30')">
                             30 Nov – 4 December 2026
                         </button>
                         <button class="nl-week-option" onclick="selectWeek(this, '23 – 27 November 2026', 'week-nov23')">
@@ -209,9 +212,239 @@
                 </div>
             </div>
 
-            <!-- ── WEEK: 23 – 27 November 2026 ── -->
             <!-- ── WEEK: 30 November – 4 December 2026 ── -->
-            <div class="nl-week-content active" id="week-nov30">
+            <!-- ── WEEK: 7 – 11 December 2026 ── -->
+            <div class="nl-week-content active" id="week-dec7">
+
+                <div class="nl-overview">
+                    <p>The Federal Reserve raised interest rates by 25 basis points to 4.00-4.25% on 9 December
+                        and signalled further tightening in 2027. Gold briefly jumped to a three-week high near
+                        $3,853 after the decision, then fell about 3.6% on Thursday as equities sold off, ending the
+                        week near $3,720 for a loss of about 2%; silver fell about 3% to around $43. Oil dropped
+                        sharply: Brent lost 7.5% over the week to $84.77, its lowest since August, on hopes of an
+                        Iran peace deal and forecasts of a market surplus. On the continent, Africa's processing
+                        push gathered pace. The US International Development Finance Corporation backed
+                        Buenassa Resources' planned $700 million copper-cobalt refinery in the DRC — the
+                        country's first Congolese-owned refinery for the two metals — and Dangote Group unveiled a
+                        $68 billion investment plan to 2030, including $15 billion for a new mining business. South
+                        Africa's mining output fell 7.3% year on year in October, and Asante Gold's lenders were
+                        due to finalise a standstill agreement during the week.</p>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Market Snapshot</div>
+                    <div class="nl-market-grid">
+                        <div class="nl-commodity">
+                            <div><div class="nl-commodity-name">Gold</div><div class="nl-commodity-price">~$3,640 – $3,853/oz</div></div>
+                            <div class="nl-commodity-trend flat">↓</div>
+                        </div>
+                        <div class="nl-commodity">
+                            <div><div class="nl-commodity-name">Silver</div><div class="nl-commodity-price">~$43.3 – $46.9/oz</div></div>
+                            <div class="nl-commodity-trend flat">↓</div>
+                        </div>
+                        <div class="nl-commodity">
+                            <div><div class="nl-commodity-name">Brent Oil</div><div class="nl-commodity-price">~$84.77/bbl (Fri)</div></div>
+                            <div class="nl-commodity-trend flat">↓</div>
+                        </div>
+                        <div class="nl-commodity">
+                            <div><div class="nl-commodity-name">Copper (LME)</div><div class="nl-commodity-price">~$12,056/t (Fri)</div></div>
+                            <div class="nl-commodity-trend flat">↓</div>
+                        </div>
+                        <div class="nl-commodity">
+                            <div><div class="nl-commodity-name">Cobalt</div><div class="nl-commodity-price">Ban in force</div></div>
+                            <div class="nl-commodity-trend flat">—</div>
+                        </div>
+                    </div>
+                    <table class="nl-fx-table" style="margin-top:24px;">
+                        <thead><tr><th>Currency</th><th>Range (vs USD)</th><th>Trend</th></tr></thead>
+                        <tbody>
+                            <tr><td>NGN — Nigerian Naira</td><td>~1,600 – 1,670 (indicative)</td><td class="trend-firm">Oil's 7.5% weekly fall a headwind for reserves</td></tr>
+                            <tr><td>ZAR — South African Rand</td><td>~18.2 – 19.2 (indicative)</td><td class="trend-firm">Pressured by firmer dollar after the Fed hike</td></tr>
+                            <tr><td>CDF — Congolese Franc</td><td>Indicative</td><td class="trend-firm">Cobalt export revenue on hold during the ban</td></tr>
+                            <tr><td>ZMW — Zambian Kwacha</td><td>~25.0 – 26.0 (indicative)</td><td class="trend-firm">Copper's weekly dip a mild headwind</td></tr>
+                            <tr><td>EUR / GBP</td><td>Indicative</td><td class="trend-firm">Dollar firmer on the Fed's tightening signal</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="nl-body-text" style="font-size:13px;color:#4a5a68;margin-top:12px;">A hawkish Fed
+                        and a stronger dollar weighed on commodity-linked currencies, while lower oil reduces
+                        revenue for exporters. FX ranges are indicative. Sources: LME, ICE, Refinitiv, CME,
+                        Fastmarkets.</p>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Key Developments — Updates from the Watch List</div>
+                    <p class="nl-body-text"><strong>Fed decision — hike delivered, more signalled.</strong> The
+                        Fed raised rates to 4.00-4.25% under Chair Kevin Warsh and signalled further tightening in
+                        2027. Gold reversed from a three-week high.</p>
+                    <p class="nl-body-text"><strong>Asante — agreement pending.</strong> Asante aimed to finalise
+                        its waiver, amendment and deferral agreement with lenders during the week of 7 December;
+                        no signing had been reported by Friday.</p>
+                    <p class="nl-body-text"><strong>DRC cobalt — ban holds.</strong> The export suspension remains
+                        in force, and the US moved to back local cobalt refining in the DRC.</p>
+                    <p class="nl-body-text"><strong>Mongbwalu.</strong> No further detail on Trafigura's $120 million
+                        financing; Trafigura reported record annual profit of $8.3 billion.</p>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Africa Positioning</div>
+                    <p class="nl-body-text">Africa digs up a large share of the world's critical minerals but
+                        refines very little of them, and this week brought a cluster of moves aimed at that missing
+                        middle of the value chain. The US DFC's backing for Buenassa Resources' Congolese-owned
+                        copper-cobalt refinery gives the DRC a path to export refined metal rather than raw
+                        hydroxide, arriving in the same month as its cobalt export ban. Dangote's $15 billion
+                        commitment to a new mining business applies the same processing-at-home model the
+                        group used in oil refining, while Kennametal's Uganda tungsten deal and the EU's strategic
+                        designation for Namibia's Uis lithium expansion add further Western-backed processing
+                        capacity. Lower oil is easing operating costs for mines just as Nigeria and Angola absorb
+                        the revenue hit from Brent's 7.5% fall, and South Africa's output kept falling even as the
+                        country offered the US a minerals-and-LNG deal to reset relations. Asante Gold's financing
+                        remains unresolved pending its lenders' agreement, a reminder that not every African
+                        mining story this week was about capital arriving.</p>
+
+                    <figure style="margin: 24px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 24px rgba(20,49,86,0.12);">
+                        <img src="images/mining-drc-buenassa-copper-cobalt-refinery.jpg"
+                             alt="Copper-cobalt refinery development in Lualaba Province, DRC, where the US International Development Finance Corporation is backing Buenassa Resources' $700 million Congolese-owned refinery"
+                             style="width:100%; height:280px; object-fit:cover; display:block;">
+                        <figcaption style="background:rgb(20,49,86); color:rgba(255,255,255,0.7); font-size:12px; padding:12px 18px; border-left:4px solid #72e2ae; font-style:italic;">
+                            The US DFC is backing Buenassa Resources' $700 million copper-cobalt refinery in
+                            Lualaba Province — the DRC's first Congolese-owned refinery for the two metals.
+                        </figcaption>
+                    </figure>
+
+                    <div class="nl-two-col">
+                        <div class="nl-col-card opps">
+                            <h4><i class="fas fa-arrow-up" style="margin-right:6px;"></i>Opportunities</h4>
+                            <ul>
+                                <li>US DFC backing for a Congolese-owned refinery opens a path to export refined copper and cobalt</li>
+                                <li>Dangote's $15bn mining push brings African-owned capital into the sector at scale</li>
+                                <li>EU strategic status for Uis lithium and Kennametal's Uganda refinery add Western-backed processing</li>
+                                <li>Lower oil reduces diesel and freight costs for mines</li>
+                                <li>Gold held above $3,700 despite the Fed hike</li>
+                            </ul>
+                        </div>
+                        <div class="nl-col-card threats">
+                            <h4><i class="fas fa-exclamation-triangle" style="margin-right:6px;"></i>Threats</h4>
+                            <ul>
+                                <li>Fed signals more hikes in 2027; dollar firmer</li>
+                                <li>Brent down 7.5% cuts revenue for Nigeria and Angola</li>
+                                <li>South African output still falling year on year</li>
+                                <li>Refinery projects face power, water and feedstock risks</li>
+                                <li>Asante's financing remains unresolved until the lender agreement is signed</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nl-takeaway">
+                    <div class="nl-takeaway-label">Key Takeaway</div>
+                    <p>Africa digs up a large share of the world's critical minerals but refines very little of them,
+                        and the value added in processing has mostly been captured elsewhere. This week showed
+                        the policy push for local processing — export bans, quotas and ownership rules — and
+                        Western financing appetite pointing in the same direction for the first time in years. The
+                        projects most likely to move from announcement to production will be the ones that secure
+                        reliable power and long-term offtake, often with development-finance backing, rather than
+                        those relying on announcements alone.</p>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Deals &amp; Strategic Moves</div>
+                    <div class="nl-deals">
+                        <div class="nl-deal">
+                            <div class="nl-deal-icon"><i class="fas fa-landmark"></i></div>
+                            <div class="nl-deal-text"><strong>Fed Hikes and Signals More; Gold Whipsaws to a
+                                Weekly Loss</strong> — Rates raised to 4.00-4.25%. Gold touched a three-week high
+                                near $3,853, then fell 3.6% on Thursday before recovering slightly to end about 2%
+                                lower near $3,720.</div>
+                        </div>
+                        <div class="nl-deal">
+                            <div class="nl-deal-icon"><i class="fas fa-industry"></i></div>
+                            <div class="nl-deal-text"><strong>US Backs DRC's First Congolese-Owned
+                                Copper-Cobalt Refinery</strong> — The DFC will invest in Buenassa Resources' $700
+                                million refinery in Lualaba, with initial output of 30,000 tonnes of copper and 5,000
+                                tonnes of cobalt a year and a proposed $1.3 billion expansion.</div>
+                        </div>
+                        <div class="nl-deal">
+                            <div class="nl-deal-icon"><i class="fas fa-gem"></i></div>
+                            <div class="nl-deal-text"><strong>Dangote Unveils $68 Billion Plan, With $15 Billion
+                                for Mining</strong> — Up $18 billion from September's plan. The group is moving into
+                                mining at scale through a new business led by former Rio Tinto executive Thierno
+                                Diallo.</div>
+                        </div>
+                        <div class="nl-deal">
+                            <div class="nl-deal-icon"><i class="fas fa-oil-can"></i></div>
+                            <div class="nl-deal-text"><strong>Brent Falls 7.5% to Its Lowest Since August</strong>
+                                — Settled at $84.77 on Friday on rising hopes of an Iran peace deal and IEA
+                                forecasts of a market surplus into 2027.</div>
+                        </div>
+                        <div class="nl-deal">
+                            <div class="nl-deal-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="nl-deal-text"><strong>South Africa's October Mining Output Falls
+                                7.3%</strong> — A smaller fall than forecast, following a revised 10.5% drop in
+                                September. South Africa has offered the US a minerals deal and LNG purchases to
+                                reset relations.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Research Spotlight — The Missing Middle</div>
+                    <p class="nl-body-text">Africa digs up a large share of the world's critical minerals but
+                        refines very little of them. Ore and concentrate leave the continent, and the value added
+                        in processing — and much of the strategic control — is captured elsewhere, mostly in
+                        China. This week brought a cluster of moves aimed at that missing middle of the value
+                        chain. Who is building it. The US DFC is backing a Congolese-owned copper-cobalt refinery
+                        in Lualaba. Kennametal's tungsten deal in Uganda includes an in-country refinery within
+                        three years. The EU has named Namibia's Uis lithium expansion a strategic project. And
+                        Dangote, Africa's largest industrial group, is committing $15 billion to mining as part of a
+                        plan built around processing at home — the same model it applied to oil refining. Why now.
+                        Two forces are converging. Producer governments are pushing harder for local processing,
+                        using export bans, quotas and ownership rules — the DRC's cobalt ban is the sharpest
+                        example. At the same time, the US and EU want supply chains that do not run through
+                        China, and are willing to fund African refining to get them. For the first time in years, the
+                        policy push and the financing appetite point in the same direction. What could hold it back.
+                        Refineries need reliable power, water, transport and skilled labour — the same constraints
+                        that hold back South African output. They also need a steady supply of feedstock and
+                        buyers for the refined product. Projects that secure power and long-term offtake, often with
+                        development-finance backing, are the ones most likely to move from announcement to
+                        production.</p>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Financing Implications</div>
+                    <p class="nl-body-text">Three themes stand out this week. The cluster of processing deals —
+                        the DFC's Buenassa backing, Kennametal's Uganda refinery commitment, the EU's Uis
+                        designation — confirms that development and strategic finance for African refining capacity
+                        is now moving in volume, and AEMBank should actively originate co-financing opportunities
+                        in this space while the policy and capital alignment holds, rather than waiting for projects to
+                        mature. Dangote's $15 billion mining commitment is a significant new source of
+                        African-owned capital competing for mining assets and should be tracked as both a
+                        potential co-investment partner and a competitor for deal flow. And Brent's 7.5% weekly fall
+                        is a reminder to stress-test any financing exposed to Nigerian or Angolan oil revenue against
+                        a sustained lower-price scenario, given the IEA's surplus forecast into 2027, while
+                        continuing to treat lower fuel costs as a modest tailwind for mine operating economics
+                        across the portfolio.</p>
+                    <div class="nl-trend-list">
+                        <div class="nl-trend-item">Actively originate co-financing opportunities in African refining capacity, following the DFC's Buenassa backing and Kennametal's Uganda tungsten refinery commitment</div>
+                        <div class="nl-trend-item">Track Dangote's new $15 billion mining business as both a potential co-investment partner and a competitor for African mining deal flow</div>
+                        <div class="nl-trend-item">Stress-test oil-revenue-exposed financing in Nigeria and Angola against a sustained lower Brent price, given the IEA's forecast surplus into 2027</div>
+                        <div class="nl-trend-item">Monitor the signing of Asante Gold's lender agreement and gold's hold above $3,700 for their read-through to West African gold financing conditions</div>
+                    </div>
+                </div>
+
+                <div class="nl-section">
+                    <div class="nl-section-title">Watch Next Week</div>
+                    <div class="nl-signals">
+                        <div class="nl-signal"><i class="fas fa-circle"></i><span>Iran talks: whether peace hopes turn into an agreement, which would keep oil under pressure.</span></div>
+                        <div class="nl-signal"><i class="fas fa-circle"></i><span>Asante: signing of the waiver and deferral agreement, and progress on the strategic review.</span></div>
+                        <div class="nl-signal"><i class="fas fa-circle"></i><span>Gold at $3,700: whether support holds as markets digest the Fed's signal of more tightening in 2027.</span></div>
+                        <div class="nl-signal"><i class="fas fa-circle"></i><span>Buenassa refinery: detail on the size of the DFC investment and the $60 million state-backed guarantee being sought for early works.</span></div>
+                        <div class="nl-signal"><i class="fas fa-circle"></i><span>Dangote mining: which minerals and countries the new mining business will target first.</span></div>
+                    </div>
+                </div>
+
+            </div><!-- end week-dec7 -->
+
+            <div class="nl-week-content" id="week-nov30">
 
                 <div class="nl-overview">
                     <p>Gold rose about 3.5% to close the week near $3,790, its second straight weekly gain, after
